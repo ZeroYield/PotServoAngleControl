@@ -1,0 +1,28 @@
+--cpu Cortex-M3
+"mg90s\startup_stm32f103xb.o"
+"mg90s\main.o"
+"mg90s\gpio.o"
+"mg90s\adc.o"
+"mg90s\tim.o"
+"mg90s\stm32f1xx_it.o"
+"mg90s\stm32f1xx_hal_msp.o"
+"mg90s\stm32f1xx_hal_gpio_ex.o"
+"mg90s\stm32f1xx_hal_adc.o"
+"mg90s\stm32f1xx_hal_adc_ex.o"
+"mg90s\stm32f1xx_hal.o"
+"mg90s\stm32f1xx_hal_rcc.o"
+"mg90s\stm32f1xx_hal_rcc_ex.o"
+"mg90s\stm32f1xx_hal_gpio.o"
+"mg90s\stm32f1xx_hal_dma.o"
+"mg90s\stm32f1xx_hal_cortex.o"
+"mg90s\stm32f1xx_hal_pwr.o"
+"mg90s\stm32f1xx_hal_flash.o"
+"mg90s\stm32f1xx_hal_flash_ex.o"
+"mg90s\stm32f1xx_hal_exti.o"
+"mg90s\stm32f1xx_hal_tim.o"
+"mg90s\stm32f1xx_hal_tim_ex.o"
+"mg90s\system_stm32f1xx.o"
+--strict --scatter "MG90S\MG90S.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "MG90S.map" -o MG90S\MG90S.axf
